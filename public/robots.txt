@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://rapbrasilia.com.br/sitemap.xml
